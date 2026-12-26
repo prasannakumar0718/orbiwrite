@@ -1,9 +1,9 @@
-HushType uses the work of others. Thank you.
+OrbiWrite uses the work of others. Thank you.
 
-1. Speech model of HushType: NVIDIA Parakeet Unified EN 0.6B, converted to int8 ONNX by the sherpa-onnx project.
+1. Speech model of OrbiWrite: NVIDIA Parakeet Unified EN 0.6B, converted to int8 ONNX by the sherpa-onnx project.
    Licensed by NVIDIA Corporation under the NVIDIA Open Model License
    (full text in part A below)
-2. Speech model of HushType Lite: NVIDIA Parakeet TDT-CTC 110M, converted to int8 ONNX by the sherpa-onnx project.
+2. Speech model of OrbiWrite Lite: NVIDIA Parakeet TDT-CTC 110M, converted to int8 ONNX by the sherpa-onnx project.
    Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 3. Engine: sherpa-onnx, Apache License 2.0 (part B)
 4. ONNX Runtime, Copyright (c) Microsoft Corporation, and Silero VAD, Copyright (c) 2020-present Silero Team: MIT License (part C)
